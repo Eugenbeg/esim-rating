@@ -5,11 +5,11 @@ description: >
   watch supports eSIM, how to set up or activate a travel eSIM, or why an
   eSIM is not working, e.g. "does my iPhone 13 support eSIM", "is my Samsung
   carrier locked", "how do I add an eSIM", "eSIM has no internet abroad",
-  "поддерживает ли мой телефон eSIM", "как установить eSIM", "eSIM не
+  "поддерживает ли мой телефон eSIM", "как подключить eSIM", "eSIM не
   работает за границей". Checks device and regional-variant support, carrier
   lock, and gives step-by-step setup and troubleshooting guidance.
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   author: "eSIM Rating"
 ---
 
