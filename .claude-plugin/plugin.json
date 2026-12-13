@@ -1,6 +1,7 @@
 {
   "name": "esim-rating",
-  "version": "0.1.0",
+  "displayName": "eSIM Rating",
+  "version": "1.0.0",
   "description": "Independent travel eSIM ratings inside Claude: rank eSIM providers for any country, find the best-value plan for a trip, review a single provider, and check whether a phone supports eSIM. Scores plans 0-10 on price per GB and plan terms, using current prices from esimrating.com and official provider pages, with sources and check dates. Answers in the user's language (English, Russian and more).",
   "author": {
     "name": "eSIM Rating",
@@ -8,6 +9,11 @@
   },
   "homepage": "https://esimrating.com",
   "repository": "https://github.com/Eugenbeg/esim-rating",
+  "documentationUrl": "https://github.com/Eugenbeg/esim-rating#readme",
+  "supportUrl": "https://github.com/Eugenbeg/esim-rating/issues",
+  "privacyPolicyUrl": "https://esimrating.com/privacy",
+  "termsOfServiceUrl": "https://esimrating.com/terms",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
     "esim",
