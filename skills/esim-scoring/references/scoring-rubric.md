@@ -41,7 +41,7 @@ Ties: lower total price first, then longer validity.
 
 ## 4. Worked example
 
-Comparison set: Japan, 10 GB, metered (prices from esimrating.com/countries/japan).
+Comparison set: Japan, 10 GB, metered (prices from the eSIM Rating page for Japan).
 
 | Plan | Price | Price/GB | Price score | Terms (val/hot/top/net/transp/num) | Terms score | Score |
 |---|---|---|---|---|---|---|
