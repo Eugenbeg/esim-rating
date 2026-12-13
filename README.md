@@ -20,7 +20,7 @@ Built by [eSIM Rating](https://esimrating.com) — an independent comparison of 
 | **Rank providers** (`rank-esim-providers`) | "Rank eSIM providers for Turkey" · «Рейтинг eSIM для Турции» | Scored ranking table for a country or region, metered and unlimited plans separately |
 | **Find an eSIM for a trip** (`find-trip-esim`) | "10 days in Japan, which eSIM?" · «Еду в Италию и Францию на 2 недели, какую eSIM взять?» | Data estimate, best plan + backup, total trip cost |
 | **Review a provider** (`review-esim-provider`) | "Is Holafly worth it?" · «Обзор Airalo» | Provider card: sample prices, position vs competitors, terms, pros/cons |
-| **Check compatibility** (`check-esim-compatibility`) | "Does my Galaxy S23 support eSIM?" · «Как установить eSIM на iPhone?» | Support verdict, carrier-lock check, install and troubleshooting steps |
+| **Check compatibility** (`check-esim-compatibility`) | "Does my Galaxy S23 support eSIM?" · «Как установить eSIM на iPhone?» | Support verdict, carrier-lock check, setup and troubleshooting steps |
 | **Scoring method** (`esim-scoring`) | Loaded automatically | The shared eSIM Rating method used by all skills |
 
 ## How plans are scored
@@ -42,7 +42,7 @@ Uses Claude's built-in web search and web fetch. No API keys, accounts or extra 
 
 ## Data and privacy
 
-- The plugin contains only instructions (skills) and reference text. It has no MCP servers, hooks, scripts or executables, and installs nothing.
+- The plugin contains only instructions (skills) and reference text. It has no MCP servers, scripts or executables, and adds nothing to your system.
 - To answer, Claude uses its own built-in web search and web fetch tools to read public pages: esimrating.com, official eSIM provider websites and help centers, and device manufacturer support pages.
 - The plugin does not collect, store or transmit personal data. It never asks for payment details, account credentials, QR codes or activation codes. The only inputs it uses are the ones the user types in the conversation (destination, trip length, phone model).
 - Answers contain no affiliate or tracking links.
@@ -53,16 +53,7 @@ Answers in the user's language — English, Russian and others.
 
 ## Setup
 
-**Claude (web, desktop):** install eSIM Rating from the Claude plugin directory, or add the `esim-rating.plugin` file built from this repository. Make sure web search is enabled.
-
-**Claude Code:**
-
-```
-/plugin marketplace add Eugenbeg/esim-rating
-/plugin install esim-rating@esim-rating
-```
-
-Nothing else to configure — no API keys or accounts.
+Add eSIM Rating from the Claude plugin directory and make sure web search is enabled. Nothing else to configure — no API keys or accounts.
 
 ---
 
