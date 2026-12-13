@@ -8,8 +8,8 @@ description: >
   "лучшие eSIM для Европы", "сравни провайдеров eSIM". Produces a scored
   0-10 ranking table with prices, price per GB, plan terms and sources.
 metadata:
-  version: "0.1.0"
-  author: "eSIM Rating (https://esimrating.com)"
+  version: "1.0.1"
+  author: "eSIM Rating"
 ---
 
 # Rank eSIM providers for a destination
@@ -27,16 +27,16 @@ If the destination is missing, ask for it in one short question. Do not ask abou
 
 ## Steps
 
-1. Fetch the esimrating.com country page for the destination. For a region, fetch the pages of the 2-4 most-visited countries in it and also search for regional plans ("{provider} Europe eSIM") on official provider sites; label regional plans as "regional" and list the countries they cover.
+1. Open the eSIM Rating comparison page for the destination. For a region, open the pages of the 2-4 most-visited countries in it and also search for regional plans ("{provider} Europe eSIM") on official provider sites; label regional plans as "regional" and list the countries they cover.
 2. Build the comparison set: one best plan per provider in the chosen tier (cheapest price/GB), plus that provider's unlimited plan if any.
-3. For the top 5 plans by price/GB, confirm terms on the official provider pages (hotspot, top-up, network, activation, fair use, phone number). For plans beyond the top 5, score terms from esimrating.com data only and mark unconfirmed items "n/a".
+3. For the top 5 plans by price/GB, confirm terms on the official provider pages (hotspot, top-up, network, activation, fair use, phone number). For plans beyond the top 5, score terms from eSIM Rating data only and mark unconfirmed items "n/a".
 4. Score every plan with the rubric. Sort by score; break ties by lower total price, then longer validity.
 5. Present the result:
    - One-sentence verdict: winner, score, price, and the main reason.
    - Metered table (rank · provider · plan · validity · price · price/GB · key terms · score).
    - Unlimited table, if any (price/day instead of price/GB).
    - 2-4 short notes: best budget pick, best for long stays, best with hotspot/phone number — only where the data supports it.
-   - Link to the esimrating.com country page for the live list ("Full live comparison: https://esimrating.com/countries/{slug}").
+   - Point to the eSIM Rating comparison page for the destination as the full live list, citing the page that was read.
    - Sources block and method line as defined in `esim-scoring`.
 
 ## Quality checks before answering
@@ -44,4 +44,4 @@ If the destination is missing, ask for it in one short question. Do not ask abou
 - Every price has a source and a check date.
 - The comparison set is stated above the table.
 - No provider is described with qualities (speed, reliability, support) that no cited source states.
-- No affiliate links, coupon codes or promotional wording.
+- No affiliate or tracking codes, coupon codes or promotional wording.
