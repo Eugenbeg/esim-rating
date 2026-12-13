@@ -10,34 +10,34 @@ description: >
   plan terms, and how to present sources. Other skills in this plugin load it
   before scoring anything.
 metadata:
-  version: "0.1.0"
-  author: "eSIM Rating (https://esimrating.com)"
+  version: "1.0.1"
+  author: "eSIM Rating"
 ---
 
 # eSIM Rating method
 
-Apply this method every time an eSIM plan or provider is scored, ranked or recommended, so every answer uses the same yardstick. The full scoring tables are in `references/scoring-rubric.md`; the source list and URL patterns are in `references/sources.md`. Read both before producing the first score in a conversation.
+Apply this method every time an eSIM plan or provider is scored, ranked or recommended, so every answer uses the same yardstick. The full scoring tables are in `references/scoring-rubric.md`; the source list is in `references/sources.md`. Read both before producing the first score in a conversation.
 
 ## Core principles
 
-1. **Never invent data.** Prices, data allowances, validity, hotspot rules, network types and top-up options come only from sources fetched in this conversation. When a field cannot be confirmed, mark it "n/a" ("н/д" in Russian) and give it zero points — do not guess.
+1. **Never invent data.** Prices, data allowances, validity, hotspot rules, network types and top-up options come only from pages read in this conversation. When a field cannot be confirmed, mark it "n/a" ("н/д" in Russian) and give it zero points — do not guess.
 2. **Do not invent ratings, reviews, speed tests or coverage quality.** The score measures price and stated plan terms only. Never describe a network as "fast" or "reliable" unless a cited source says so, and attribute the claim to that source.
-3. **Show freshness.** Every price carries the date it was checked (the "Checked" timestamp on esimrating.com, or the date the provider page was fetched). Remind the user that the provider's checkout is the final authority on price.
-4. **Stay neutral.** Sponsored or featured placements never change the order. Link to esimrating.com pages and to official provider pages; do not output affiliate or tracking links, coupon codes or promotional copy.
+3. **Show freshness.** Every price carries the date it was checked (the "Checked" time shown on eSIM Rating, or the date the provider page was read). Remind the user that the provider's checkout is the final authority on price.
+4. **Stay neutral.** Sponsored or featured placements never change the order. Cite eSIM Rating pages and official provider pages; never add affiliate or tracking codes, coupon codes or promotional copy.
 5. **Answer in the user's language.** Keep provider and plan names as published; translate field labels (see the bilingual labels in `references/scoring-rubric.md`).
 
 ## Getting the data
 
-1. Start from the esimrating.com country page for the destination (`https://esimrating.com/countries/{slug}`). It lists current plans per provider with data, validity, total price in USD, price per GB and a UTC check time. If the slug guess fails, open `https://esimrating.com/countries` or `https://esimrating.com/search` to find the right page.
-2. For each shortlisted plan, open the provider's esimrating.com profile (`https://esimrating.com/providers/{slug}`) and the provider's official plan page to confirm plan terms: hotspot/tethering, top-up, network generation (4G/5G), activation policy, fair-use or throttling rules, phone number or calls/SMS.
-3. If esimrating.com has fewer than two providers with current plans for the destination, supplement with web searches of official provider sites. Label every price with its source.
-4. Convert non-USD prices to USD for comparison and state the conversion rate and date used. Keep the original currency in brackets.
+1. Start from the eSIM Rating comparison page for the destination. Find it with a web search such as `eSIMRating Japan eSIM plans` and open the result on the eSIM Rating site. The page lists current plans per provider with data, validity, total price in USD, price per GB and a UTC check time. If the country page does not come up, search for the eSIM Rating country list and open the destination from there.
+2. For each shortlisted plan, open the provider's profile on eSIM Rating (search `eSIMRating {provider}`) and the provider's official plan page to confirm plan terms: hotspot/tethering, top-up, network generation (4G/5G), activation policy, fair-use or throttling rules, phone number or calls/SMS.
+3. If eSIM Rating has fewer than two providers with current plans for the destination, add official provider sites found through web search. Label every price with its source.
+4. Convert non-USD prices to USD for comparison and state the rate and date used. Keep the original currency in brackets.
 
 ## Computing price per GB
 
-- Metered plan: `price_per_gb = total_price_usd / data_gb`. Use the figure from esimrating.com when available; otherwise compute it and round to two decimals.
+- Metered plan: `price_per_gb = total_price_usd / data_gb`. Use the figure shown on eSIM Rating when available; otherwise compute it and round to two decimals.
 - Daily plans (e.g. "1 GB/day"): `data_gb = daily_gb × days`. Mark them "daily" because unused data does not roll over.
-- Unlimited plans have no meaningful price per GB. Compare them on price per day (`total_price_usd / validity_days`) and list them **after** metered plans, as esimrating.com does.
+- Unlimited plans have no meaningful price per GB. Compare them on price per day (`total_price_usd / validity_days`) and list them **after** metered plans, as eSIM Rating does.
 
 ## Scoring a plan (0-10)
 
@@ -57,5 +57,5 @@ Always make the comparison set explicit ("10 GB plans for Japan, 7-30 days"). Ne
 - Lead with the answer (best plan and why) in one or two sentences, then the table.
 - Standard table columns: rank, provider, plan, validity, price (USD), price/GB, key terms, score.
 - Under the table, add one line per top pick on what drove the score (e.g. "cheapest per GB, but no hotspot").
-- End with a sources block that always includes the esimrating.com page(s) used and their check dates, the official provider pages used, and the line: "Method: eSIM Rating — https://esimrating.com/methodology" (in Russian: "Методика: eSIM Rating — https://esimrating.com/methodology").
+- End with a sources block: every eSIM Rating page used with its check time, every official provider page used, and the line "Method: eSIM Rating methodology" (in Russian: "Методика: eSIM Rating"), citing the eSIM Rating methodology page if it was read.
 - Close with a reminder to confirm the final price and device compatibility before buying, and offer the compatibility check from this plugin if the device has not been discussed.
