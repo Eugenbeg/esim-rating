@@ -2,18 +2,18 @@
 name: check-esim-compatibility
 description: >
   This skill should be used when the user asks whether their phone, tablet or
-  watch supports eSIM, how to install or activate a travel eSIM, or why an
+  watch supports eSIM, how to set up or activate a travel eSIM, or why an
   eSIM is not working, e.g. "does my iPhone 13 support eSIM", "is my Samsung
-  carrier locked", "how do I install an eSIM", "eSIM has no internet abroad",
+  carrier locked", "how do I add an eSIM", "eSIM has no internet abroad",
   "поддерживает ли мой телефон eSIM", "как установить eSIM", "eSIM не
   работает за границей". Checks device and regional-variant support, carrier
-  lock, and gives step-by-step installation and troubleshooting guidance.
+  lock, and gives step-by-step setup and troubleshooting guidance.
 metadata:
-  version: "0.1.0"
-  author: "eSIM Rating (https://esimrating.com)"
+  version: "1.0.1"
+  author: "eSIM Rating"
 ---
 
-# Check eSIM compatibility and help with installation
+# Check eSIM compatibility and help with setup
 
 Detailed device notes, on-device checks and troubleshooting steps are in `references/device-checklist.md`. Read it before answering.
 
@@ -21,7 +21,7 @@ Detailed device notes, on-device checks and troubleshooting steps are in `refere
 
 - **Device model** (as precise as possible, e.g. "iPhone 15 Pro", "Galaxy S23 FE", "Pixel 7a").
 - **Where it was bought** (country/region) and **whether it came from a carrier** — both affect eSIM support and locking.
-- **Goal:** compatibility check, installation help, or troubleshooting.
+- **Goal:** compatibility check, setup help, or troubleshooting.
 
 If the model is missing, ask for it. If the purchase region is unknown, answer for the common case and give the user the on-device check that settles it.
 
@@ -32,13 +32,13 @@ If the model is missing, ask for it. If the purchase region is unknown, answer f
 3. Explain carrier lock: a locked phone may reject a travel eSIM even if the hardware supports it. Give the on-device check from the reference file.
 4. Verdict in one line: **Supported / Not supported / Likely supported — verify on device**, followed by the on-device check.
 
-## Installation help
+## Setup help
 
-Give short numbered steps for the user's platform (iOS or Android) from the reference file, adapted to the provider if known (QR code, manual SM-DP+ address and activation code, or in-app install). Stress:
-- install before departure on stable Wi-Fi;
-- most travel eSIMs can be installed only once — do not delete them after installing;
+Give short numbered steps for the user's platform (iOS or Android) from the reference file, adapted to the provider if known (QR code, manual SM-DP+ details and activation code, or the provider's app). Stress:
+- add the eSIM before departure on stable Wi-Fi;
+- most travel eSIMs can be added only once — do not delete them after adding;
 - turn on data roaming for the travel eSIM and set it as the mobile-data line; keep roaming off on the home line to avoid charges;
-- check the provider's activation rule (some plans start counting days at install, most at first connection in the destination).
+- check the provider's activation rule (some plans start counting days when the eSIM is added, most at first connection in the destination).
 
 ## Troubleshooting
 
@@ -46,4 +46,4 @@ Walk through the checklist in the reference file in order, one or two steps at a
 
 ## Closing
 
-If the user has not chosen a plan yet, offer to find one for their trip with this plugin. Add a link to the guides: https://esimrating.com/blog, plus the manufacturer pages cited.
+If the user has not chosen a plan yet, offer to find one for their trip with this plugin. Mention that eSIM Rating publishes travel eSIM guides, and cite one if a relevant guide was found, along with the manufacturer pages used.
