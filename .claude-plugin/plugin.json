@@ -1,7 +1,7 @@
 {
   "name": "esim-rating",
   "displayName": "eSIM Rating",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Independent travel eSIM ratings inside Claude: rank eSIM providers for any country, find the best-value plan for a trip, review a single provider, and check whether a phone supports eSIM. Scores plans 0-10 on price per GB and plan terms, using current prices from eSIM Rating and official provider pages, with sources and check dates. Answers in the user's language (English, Russian and more).",
   "author": {
     "name": "eSIM Rating",
