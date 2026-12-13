@@ -20,7 +20,7 @@ Built by [eSIM Rating](https://esimrating.com) — an independent comparison of 
 | **Rank providers** (`rank-esim-providers`) | "Rank eSIM providers for Turkey" · «Рейтинг eSIM для Турции» | Scored ranking table for a country or region, metered and unlimited plans separately |
 | **Find an eSIM for a trip** (`find-trip-esim`) | "10 days in Japan, which eSIM?" · «Еду в Италию и Францию на 2 недели, какую eSIM взять?» | Data estimate, best plan + backup, total trip cost |
 | **Review a provider** (`review-esim-provider`) | "Is Holafly worth it?" · «Обзор Airalo» | Provider card: sample prices, position vs competitors, terms, pros/cons |
-| **Check compatibility** (`check-esim-compatibility`) | "Does my Galaxy S23 support eSIM?" · «Как установить eSIM на iPhone?» | Support verdict, carrier-lock check, setup and troubleshooting steps |
+| **Check compatibility** (`check-esim-compatibility`) | "Does my Galaxy S23 support eSIM?" · «Как подключить eSIM на iPhone?» | Support verdict, carrier-lock check, how to add the eSIM, troubleshooting |
 | **Scoring method** (`esim-scoring`) | Loaded automatically | The shared eSIM Rating method used by all skills |
 
 ## How plans are scored
@@ -51,9 +51,9 @@ Uses Claude's built-in web search and web fetch. No API keys, accounts or extra 
 
 Answers in the user's language — English, Russian and others.
 
-## Setup
+## Requirements
 
-Add eSIM Rating from the Claude plugin directory and make sure web search is enabled. Nothing else to configure — no API keys or accounts.
+Web search turned on in Claude. No API keys, accounts or extra connectors.
 
 ---
 
