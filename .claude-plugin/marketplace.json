@@ -1,0 +1,17 @@
+{
+  "name": "esim-rating",
+  "owner": {
+    "name": "eSIM Rating"
+  },
+  "metadata": {
+    "description": "eSIM Rating plugins for Claude by esimrating.com"
+  },
+  "plugins": [
+    {
+      "name": "esim-rating",
+      "source": "./",
+      "description": "Independent travel eSIM ratings: rank providers, find the best plan for a trip, review a provider, check eSIM compatibility.",
+      "homepage": "https://esimrating.com"
+    }
+  ]
+}
