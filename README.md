@@ -40,6 +40,13 @@ Principles: no invented prices, reviews, speed tests or coverage claims; every p
 
 Uses Claude's built-in web search and web fetch. No API keys, accounts or extra connectors are required.
 
+## Data and privacy
+
+- The plugin contains only instructions (skills) and reference text. It has no MCP servers, hooks, scripts or executables, and installs nothing.
+- To answer, Claude uses its own built-in web search and web fetch tools to read public pages: esimrating.com, official eSIM provider websites and help centers, and device manufacturer support pages.
+- The plugin does not collect, store or transmit personal data. It never asks for payment details, account credentials, QR codes or activation codes. The only inputs it uses are the ones the user types in the conversation (destination, trip length, phone model).
+- Answers contain no affiliate or tracking links.
+
 ## Languages
 
 Answers in the user's language — English, Russian and others.
