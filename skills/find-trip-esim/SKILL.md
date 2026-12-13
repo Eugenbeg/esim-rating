@@ -9,8 +9,8 @@ description: >
   finds plans that cover the whole trip, scores them 0-10 and recommends the
   best option with a backup.
 metadata:
-  version: "0.1.0"
-  author: "eSIM Rating (https://esimrating.com)"
+  version: "1.0.1"
+  author: "eSIM Rating"
 ---
 
 # Find the best eSIM for a trip
@@ -42,7 +42,7 @@ If destination or trip length is missing, ask for both in a single short questio
 
 ## Steps
 
-1. **Single country:** fetch the esimrating.com country page. **Several countries:** fetch each country's page AND look for regional plans that cover all of them; compare "one regional plan" against "separate local plans" on total trip cost and convenience (one install vs several).
+1. **Single country:** open the eSIM Rating comparison page for the destination. **Several countries:** open each country's page AND look for regional plans that cover all of them; compare "one regional plan" against "separate local plans" on total trip cost and convenience (one eSIM vs several).
 2. Keep only plans that meet the data need (or allow top-up) and cover the trip length (or allow extension). Prefer one plan over stacked plans unless stacking is clearly cheaper — show both totals if so.
 3. Confirm terms for the top 3-5 candidates on official provider pages, focusing on whatever the user said they need (hotspot, number, 5G).
 4. Score with the rubric and sort.
@@ -51,6 +51,6 @@ If destination or trip length is missing, ask for both in a single short questio
    - **Backup option**: the next-best plan with a different trade-off (e.g. cheaper but no hotspot, or unlimited).
    - Table of the top 3-5 candidates with trip total cost added as a column.
    - Assumptions used (data profile, dates, currency rate).
-   - Practical tips: buy and install over Wi-Fi before departure, activation timing per the provider's rule, keep the home SIM's roaming off to avoid charges.
-   - Link to the esimrating.com country page(s), sources block and method line.
+   - Practical tips: buy and set up the eSIM over Wi-Fi before departure, activation timing per the provider's rule, keep the home SIM's roaming off to avoid charges.
+   - The eSIM Rating comparison page(s) used, the sources block and the method line.
    - If the phone model is unknown, end with an offer to check eSIM compatibility.
